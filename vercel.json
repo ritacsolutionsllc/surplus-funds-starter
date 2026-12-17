@@ -1,0 +1,26 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "functions": {
+    "app/api/**/*.ts": {
+      "maxDuration": 30
+    }
+  },
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "@supabase-url",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "@supabase-anon-key",
+    "SUPABASE_SERVICE_ROLE_KEY": "@supabase-service-role-key",
+    "STRIPE_SECRET_KEY": "@stripe-secret-key",
+    "STRIPE_WEBHOOK_SECRET": "@stripe-webhook-secret",
+    "NEXT_PUBLIC_APP_URL": "@app-url",
+    "STRIPE_PRICE_MONTHLY_STARTER": "@stripe-price-monthly-starter",
+    "STRIPE_PRICE_MONTHLY_PRO": "@stripe-price-monthly-pro",
+    "STRIPE_PRICE_MONTHLY_SCALE": "@stripe-price-monthly-scale",
+    "STRIPE_PRICE_YEARLY_PRO": "@stripe-price-yearly-pro",
+    "STRIPE_PRICE_YEARLY_SCALE": "@stripe-price-yearly-scale",
+    "ADMIN_EMAILS": "@admin-emails"
+  }
+}
